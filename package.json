@@ -20,7 +20,7 @@
     "emoji-mart": "^2.10.0",
     "emoji-regex": "^8.0.0",
     "events": "^3.0.0",
-    "i18next": "26.2.0",
+    "i18next": "26.7.2",
     "i18next-localstorage-backend": "^2.1.2",
     "idb-keyval": "^3.2.0",
     "iframe-resizer": "^4.2.1",
